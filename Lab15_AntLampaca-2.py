@@ -1,5 +1,5 @@
 """
-Program Name: cubes.py
+Program Name: Lab15_AntLampaca-2.py
 Author Antoni Labsz
 Purpose: Creates and saves two plots of cubic numbers: first 5 cubes and first 5000 cubes.
 Starter Code: None
